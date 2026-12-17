@@ -18,6 +18,11 @@ eval/*
 scripts/roundtrip_compare.py
 tests/
 CHANGELOG.md
-CLAUDE.md
 IGNORE/
 .claude/settings.local.json
+
+# fork: video input dan hasil bedah tidak boleh masuk repo publik ini
+/input/
+/*.mp4
+/*.mov
+/*.webm

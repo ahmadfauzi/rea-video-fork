@@ -1,5 +1,7 @@
 # 安装与 VLM 配置
 
+> **Fork ini (Claude Code cloud):** pemasangan lewat `scripts/cloud_setup.sh` (otomatis lewat hook SessionStart atau Setup script environment, lihat `docs/cloud-id.md`). Jangan memasang dari `JuneYaooo/rea-video` upstream. Bagian VLM di bawah hanya dipakai kalau pengguna sendiri memintanya.
+
 ## 安装（一次性）
 
 ```bash
